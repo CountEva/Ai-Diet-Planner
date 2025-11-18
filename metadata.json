@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Diet Planner",
+  "description": "A smart system that generates customized daily diet plans. It leverages user inputs to calculate caloric needs, macronutrient distribution, and meal recommendations.",
+  "requestFramePermissions": []
+}
